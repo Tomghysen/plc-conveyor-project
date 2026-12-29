@@ -7,7 +7,6 @@ A conveyor that runs back and forth between two limit switches, controlled by a 
 <p>
   <img src="photos/panel_front.jpg" height="420" alt="Panel front">
   <img src="photos/panel_inside.jpg" height="420" alt="Panel inside">
-  <img src="photos/full_rig.jpg" height="420" alt="Panel and conveyor">
 </p>
 
 ## What it does
@@ -36,6 +35,6 @@ A conveyor that runs back and forth between two limit switches, controlled by a 
 
 ## Drive output
 
-Measured at the motor terminals. Blue is the drive's PWM voltage, about 700 V peak to peak. Yellow is the motor current, which the windings smooth into a sine wave.
+Measured phase to phase at the motor terminals. Blue is the drive's PWM voltage, about 700 V peak to peak. Yellow is the motor current, which the windings smooth into a sine wave.
 
 <img src="photos/scope.jpg" width="600" alt="Oscilloscope showing PWM voltage and motor current">
