@@ -2,9 +2,11 @@
 
 A conveyor that runs back and forth between two limit switches, controlled by a PLC panel I designed, wired and programmed at home.
 
-![Conveyor running](photos/conveyor_running.gif)
+<p align="center">
+  <img src="photos/conveyor_running.gif" alt="Conveyor running">
+</p>
 
-<p>
+<p align="center">
   <img src="photos/panel_front.jpg" height="420" alt="Panel front">
   <img src="photos/panel_inside.jpg" height="420" alt="Panel inside">
 </p>
@@ -37,7 +39,9 @@ Five pages, drawn in QElectroTech, with wire numbers that match the panel. This 
 
 Measured phase to phase at the motor terminals. Blue is the drive's PWM voltage, about 700 V peak to peak. Yellow is the motor current, which the windings smooth into a sine wave.
 
-<img src="photos/scope.jpg" width="600" alt="Oscilloscope showing PWM voltage and motor current">
+<p align="center">
+  <img src="photos/scope.jpg" width="600" alt="Oscilloscope showing PWM voltage and motor current">
+</p>
 
 ## Hardware
 
